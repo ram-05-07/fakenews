@@ -76,7 +76,6 @@ The front end of the website was integrated with the prediction code using a pyt
 
 To introduce users to various trends observed in the spread of fake news, data was obtained from statistical websites which was then visualised using matplotlib and seaborn python modules. These graphs were saved and used by the front end of the website.
 
-You can view the file here: [https://github.com/Radhasingh95/FakeNewsProject/blob/main/Statistics.ipynb]
 
  
 ## How to Run the Code
